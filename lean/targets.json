@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011103-AAC2-InducedHereditaryTriangleRamseyCompactnessCounterexample",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "589545689a0b547859ce6d945945502ccf1859742359498c8b673c47913327dd",
+      "source": {
+        "revision": "ee95c1018010071f8ab44bc77246471f8b63d0c7",
+        "path": "README.md",
+        "sha256": "17056e896b52670b7e61b5d8c60a3f237dfbcdf4a9734e7fbc27ca6fbfdac279",
+        "authors": [
+          "Brian Saturnino"
+        ],
+        "locator": "Section 2, Main Theorem 1, second clause, p. 2, and Section 8, Lemmas 15–17 and Proposition 18, pp. 9–10.",
+        "prior_credit": "Brian Saturnino stated and proved the induced-subgraph analogue, using the sparse Ramsey theorem of Jaroslav Nešetřil and Vojtěch Rödl. The Erdos638 Lean project formalizes the induced family and the consequence for arbitrary infinite palettes."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exists a family $S$ of finite simple graphs, closed under isomorphism and taking finite induced subgraphs, that has both of the following properties.\n\n1. For every positive integer $n$, some $G_n\\in S$ has a monochromatic triangle in every edge colouring with a palette of size $n$.\n2. For every infinite cardinal $\\kappa$ and every simple graph $G$ whose finite induced subgraphs all lie in $S$, there is an edge colouring of $G$ with a palette of size $\\kappa$ and no monochromatic triangle.",
+          "title": "An induced subgraph-closed counterexample to infinite-palette triangle Ramsey transfer",
+          "value": "Makes explicit that a single induced-subgraph-closed family defeats every infinite palette while furnishing the full finite-colour Ramsey hypothesis."
+        },
+        "zh": {
+          "statement": "存在一个有限简单图族 $S$，在图同构和取有限诱导子图下封闭，并同时具有以下两项性质。\n\n1. 对每个正整数 $n$，都有某个 $G_n\\in S$，使得用大小为 $n$ 的色集给它的边染色时，任何染色都含有单色三角形。\n2. 对每个无限基数 $\\kappa$ 和每个有限诱导子图都属于 $S$ 的简单图 $G$，都能用大小为 $\\kappa$ 的色集给 $G$ 的边染色，使得没有单色三角形。",
+          "title": "诱导子图闭合图族中单色三角形拉姆齐性质的无限色反例",
+          "value": "明确同一个诱导子图闭合图族对所有有限色数都有拉姆齐见证，同时对每个无限色集都给出反例。"
+        }
+      }
+    }
+  }
 }
